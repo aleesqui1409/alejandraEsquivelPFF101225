@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link de fuente google fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- link de nuestro css externo -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Home</title>
+  </head>
+  <body>
+    <header class="header">
+      <p class="header__logo">
+        <a href="./index.html">Tienda Embark</a>
+      </p>
+      <nav class="header__nav">
+        <ul>
+          <li>
+            <a href="./index.html">Home</a>
+          </li>
+          <li>
+            <!-- lo anulo con # porque no tengo pagina aun, es solo provisorio -->
+            <a href="./pages/contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 class="titulo-home">Bienvenidos a la perfumeria "La Bella"</h1>
+      <p class="parrafo-home">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid quas
+        optio dolorum quos pariatur sint culpa vitae incidunt sequi delectus
+        repellat minima quam, consectetur eaque voluptate eum veniam debitis
+        nostrum, assumenda cum! Blanditiis nam qui natus molestias. Porro
+        tempora soluta fuga rem quaerat explicabo. Culpa laboriosam a vitae
+        quisquam nesciunt.
+      </p>
+
+      <!-- <br> provisorio, hasta ver margin y padding -->
+
+      <section class="productos-home">
+        <h2>Algunos de nuestros productos</h2>
+
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <!-- <article class="tarjeta-producto">
+            <img src="./img/perfume1.jpeg" alt="Perfume 1" />
+            <h3>Perfume 1</h3>
+            <p>Precio: $40</p>
+          </article>
+
+          <article class="tarjeta-producto">
+            <img src="./img/perfume2.jpeg" alt="Perfume 2" />
+            <h3>Perfume 2</h3>
+            <p>Precio: $30</p>
+          </article>
+
+          <article class="tarjeta-producto">
+            <img src="./img/perfume3.jpeg" alt="Perfume 3" />
+            <h3>Perfume 3</h3>
+            <p>Precio: $20</p>
+          </article>
+          <article class="tarjeta-producto">
+            <img src="./img/perfume4.jpeg" alt="Perfume 4" />
+            <h3>Perfume 4</h3>
+            <p>Precio: $10</p>
+          </article> 
+          <article class="tarjeta-producto">
+            <img src="./img/perfume5.jpeg" alt="Perfume 5" />
+            <h3>Perfume 5</h3>
+            <p>Precio: $15</p>
+          </article> -->
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Esta pagina fue diseñada por Alejandra para TT</p>
+      <nav>
+        <ul>
+          <li>Instagram</li>
+          <li>Facebook</li>
+          <li>Whatsapp</li>
+        </ul>
+      </nav>
+    </footer>
+
+    <!-- Enlazo el js antes del ciere del body -->
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
